@@ -41,7 +41,7 @@ Architecture: $ARCH
 Installed-Size: $SIZE
 Maintainer: Andrej Ristic <andrej.s.ristic@gmail.com>
 Depends: libc6 (>= 2.34), libgl1, libegl1, libfontconfig1, libxkbcommon0, libdbus-1-3
-Homepage: https://github.com/andrejristic/pseek
+Homepage: https://github.com/zeravatechnologies/andrej-pseek
 Description: PSEEK - a guarded job-search operator
  A desktop job-search assistant with a PSE Guardian over its file access and
  network egress: it harvests postings, drafts applications and tracks replies,
